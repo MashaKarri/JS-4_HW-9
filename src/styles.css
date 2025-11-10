@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f6f9ff;
+  font-family: "Nunito", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 500px;
+  margin: 70px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+input {
+  width: 80%;
+  padding: 12px 10px;
+  margin: 0 auto 15px auto;
+  border: 2px solid #e1d8ef;
+  border-radius: 8px;
+  font-size: 16px;
+  display: block;
+}
+
+input:focus {
+  border-color: #beaeff;
+  outline: none;
+}
+
+.addContactBtn {
+  display: block;
+  margin: 0 auto 15px;
+  width: 30%;
+  padding: 12px;
+  background-color: #7b5cf7;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.addContactBtn:hover {
+  background-color: #5a3dcf;
+}
+
+.contactList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contactList li {
+  background-color: #f9f9ff;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contactList p {
+  margin: 5px 0;
+  font-size: 17px;
+}
+
+.contactList button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.editBtn {
+  background-color: #ffa600;
+  color: #ffffff;
+}
+
+.editBtn:hover {
+  background-color: #ea9502;
+}
+
+.deleteBtn {
+  background-color: #f91010;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background-color: #ba0000;
+}
